@@ -1,0 +1,15 @@
+carpet:
+  #类别
+  category:
+    caa: CAA
+
+  rule:
+    test_bool:
+      name: test command
+      desc: on/off test command
+
+#自定义命令消息
+caa:
+  command:
+    test_bool:
+      success: "success:%d"

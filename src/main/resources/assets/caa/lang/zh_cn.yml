@@ -1,0 +1,15 @@
+carpet:
+  #类别
+  category:
+    caa: CAA
+
+  rule:
+    test_bool:
+      name: test命令
+      desc: 开关test命令
+
+#自定义命令消息
+caa:
+  command:
+    test_bool:
+      success: "执行成功:%d"

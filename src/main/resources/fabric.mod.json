@@ -1,0 +1,43 @@
+{
+	"schemaVersion": 1,
+	"id": "caa",
+	"version": "${version}",
+	"name": "caa",
+	"description": "This is a Carpet Abs Addition mod.",
+	"authors": [
+		"chenjunfu2"
+	],
+	"contact": {
+		"homepage": "https://github.com/chenjunfu2/carpet-abs-addition",
+		"issues": "https://github.com/chenjunfu2/carpet-abs-addition/issues",
+		"sources": "https://github.com/chenjunfu2/carpet-abs-addition"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/caa/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"chenjunfu2.caa.CAA"
+		],
+		"client": [
+			"chenjunfu2.caa.CaaClient"
+		]
+	},
+	"mixins": [
+		"caa.mixins.json",
+		{
+			"config": "caa.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.10",
+		"minecraft": "~1.20.1",
+		"carpet": ">=1.4.112",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
