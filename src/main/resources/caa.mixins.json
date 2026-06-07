@@ -3,7 +3,8 @@
 	"package": "chenjunfu2.caa.mixin",
 	"compatibilityLevel": "JAVA_17",
 	"mixins": [
-		"ExampleMixin"
+		"BrewingStandBlockEntityMixin",
+		"ItemStackAccessor"
 	],
 	"injectors": {
 		"defaultRequire": 1
